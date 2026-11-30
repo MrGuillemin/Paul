@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "pages": [
     {
       "path": "index.html",
@@ -433,6 +433,15 @@
       "parent": "conjugaison/index.html",
       "description": "Ancienne adresse conservée.",
       "kind": "redirect"
+    },
+    {
+      "path": "Histoire/Lecon-2/Inventions-majeures/index.html",
+      "title": "Partie 4 · Les inventions majeures du XIXᵉ siècle et les grandes inventions techniques",
+      "subject": "Histoire et géographie",
+      "category": "Histoire",
+      "parent": "Histoire/Lecon-2/index.html",
+      "description": "Dates, usages, siècles, frises et appareils historiques.",
+      "kind": "lesson"
     }
   ]
 }

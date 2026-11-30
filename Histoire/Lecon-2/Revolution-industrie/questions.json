@@ -382,7 +382,8 @@
           ],
           "explanation": "Les dates visibles ne suffisent pas à identifier les inventions.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-1-29"
+          "id": "h2-industrie-1-29",
+          "context": "Document de départ de la partie 3 : les légendes des cinq dates n’étaient pas lisibles. La partie 4 fournit désormais les correspondances du cahier."
         },
         {
           "type": "choice",
@@ -1599,7 +1600,7 @@
       "poolNote": "20 transformations et conclusions distinctes du cours ; les associations redondantes ont été écartées."
     },
     {
-      "title": "Bilan cumulatif des trois parties",
+      "title": "Bilan général H2 · Les quatre parties",
       "questions": [
         {
           "type": "choice",
@@ -1612,7 +1613,8 @@
           ],
           "explanation": "La machine à vapeur produit un mouvement sans force humaine ou animale.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-01"
+          "id": "h2-industrie-6-01",
+          "skill": "vapeur"
         },
         {
           "type": "choice",
@@ -1625,7 +1627,8 @@
           ],
           "explanation": "Le cours de la première partie utilise 1769.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-02"
+          "id": "h2-industrie-6-02",
+          "skill": "vapeur"
         },
         {
           "type": "choice",
@@ -1638,7 +1641,8 @@
           ],
           "explanation": "Le repère étudié est le début du XIXᵉ siècle.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-03"
+          "id": "h2-industrie-6-03",
+          "skill": "vapeur"
         },
         {
           "type": "choice",
@@ -1651,7 +1655,8 @@
           ],
           "explanation": "La première partie indique une très grande puissance.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-04"
+          "id": "h2-industrie-6-04",
+          "skill": "vapeur"
         },
         {
           "type": "choice",
@@ -1664,7 +1669,8 @@
           ],
           "explanation": "Le charbon chauffe l’eau qui produit de la vapeur.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-05"
+          "id": "h2-industrie-6-05",
+          "skill": "vapeur"
         },
         {
           "type": "choice",
@@ -1677,7 +1683,8 @@
           ],
           "explanation": "La vapeur actionne le piston.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-06"
+          "id": "h2-industrie-6-06",
+          "skill": "vapeur"
         },
         {
           "type": "choice",
@@ -1690,7 +1697,8 @@
           ],
           "explanation": "Le cours associe le train à 1804.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-07"
+          "id": "h2-industrie-6-07",
+          "skill": "transports"
         },
         {
           "type": "choice",
@@ -1703,7 +1711,8 @@
           ],
           "explanation": "Le cours associe le bateau à vapeur à 1807.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-08"
+          "id": "h2-industrie-6-08",
+          "skill": "transports"
         },
         {
           "type": "choice",
@@ -1716,7 +1725,8 @@
           ],
           "explanation": "Le cours associe l’automobile à 1886.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-09"
+          "id": "h2-industrie-6-09",
+          "skill": "transports"
         },
         {
           "type": "choice",
@@ -1729,7 +1739,8 @@
           ],
           "explanation": "Les usines sont étudiées dans la troisième partie.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-10"
+          "id": "h2-industrie-6-10",
+          "skill": "industrie"
         },
         {
           "type": "choice",
@@ -1742,7 +1753,8 @@
           ],
           "explanation": "Les premières usines regroupent les machines.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-11"
+          "id": "h2-industrie-6-11",
+          "skill": "industrie"
         },
         {
           "type": "choice",
@@ -1755,7 +1767,8 @@
           ],
           "explanation": "Les deux effets sont rapidité et quantité.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-12"
+          "id": "h2-industrie-6-12",
+          "skill": "industrie"
         },
         {
           "type": "text",
@@ -1765,7 +1778,8 @@
           "explanation": "Le charbon fournit la chaleur.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-13"
+          "id": "h2-industrie-6-13",
+          "skill": "vapeur"
         },
         {
           "type": "text",
@@ -1775,7 +1789,8 @@
           "explanation": "Le mécanisme transmet le mouvement à la roue.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-14"
+          "id": "h2-industrie-6-14",
+          "skill": "vapeur"
         },
         {
           "type": "text",
@@ -1785,7 +1800,8 @@
           "explanation": "La première partie nomme le balancier et la bielle.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-15"
+          "id": "h2-industrie-6-15",
+          "skill": "vapeur"
         },
         {
           "type": "text",
@@ -1795,7 +1811,8 @@
           "explanation": "Ferroviaire renvoie au chemin de fer.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-16"
+          "id": "h2-industrie-6-16",
+          "skill": "transports"
         },
         {
           "type": "text",
@@ -1805,7 +1822,8 @@
           "explanation": "Maritime renvoie à la mer.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-17"
+          "id": "h2-industrie-6-17",
+          "skill": "transports"
         },
         {
           "type": "text",
@@ -1815,7 +1833,8 @@
           "explanation": "Le document indique 2 859 km.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-18"
+          "id": "h2-industrie-6-18",
+          "skill": "transports"
         },
         {
           "type": "text",
@@ -1825,7 +1844,8 @@
           "explanation": "Le document indique 32 601 km.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-19"
+          "id": "h2-industrie-6-19",
+          "skill": "transports"
         },
         {
           "type": "text",
@@ -1835,7 +1855,8 @@
           "explanation": "Le cours indique à partir de 1880.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-20"
+          "id": "h2-industrie-6-20",
+          "skill": "industrie"
         },
         {
           "type": "text",
@@ -1845,7 +1866,8 @@
           "explanation": "Les machines ont énormément besoin de charbon.",
           "hint": "Relis la règle ou le repère correspondant.",
           "strict": false,
-          "id": "h2-industrie-6-21"
+          "id": "h2-industrie-6-21",
+          "skill": "industrie"
         },
         {
           "type": "select",
@@ -1858,7 +1880,8 @@
           "explanation": "La chaleur permet de produire la vapeur.",
           "hint": "Observe le contexte et les mots importants.",
           "context": "Chauffer l’eau avec le charbon",
-          "id": "h2-industrie-6-22"
+          "id": "h2-industrie-6-22",
+          "skill": "vapeur"
         },
         {
           "type": "select",
@@ -1871,7 +1894,8 @@
           "explanation": "Le commerce bénéficie des nouveaux transports.",
           "hint": "Observe le contexte et les mots importants.",
           "context": "Transport plus facile des marchandises",
-          "id": "h2-industrie-6-23"
+          "id": "h2-industrie-6-23",
+          "skill": "transports"
         },
         {
           "type": "select",
@@ -1884,7 +1908,8 @@
           "explanation": "Le réseau ferré devient plus étendu.",
           "hint": "Observe le contexte et les mots importants.",
           "context": "Extension du réseau ferré",
-          "id": "h2-industrie-6-24"
+          "id": "h2-industrie-6-24",
+          "skill": "transports"
         },
         {
           "type": "select",
@@ -1897,20 +1922,22 @@
           "explanation": "Les machines sont regroupées dans de grands bâtiments.",
           "hint": "Observe le contexte et les mots importants.",
           "context": "Regroupement des machines",
-          "id": "h2-industrie-6-25"
+          "id": "h2-industrie-6-25",
+          "skill": "industrie"
         },
         {
           "type": "select",
           "prompt": "Associe les éléments du cours.",
-          "answer": "Énergies de développement de nouvelles sources d’énergie",
+          "answer": "De nouvelles sources d’énergie aux côtés du charbon",
           "options": [
-            "Énergies de développement de nouvelles sources d’énergie",
+            "De nouvelles sources d’énergie aux côtés du charbon",
             "Noms des inventions illisibles"
           ],
           "explanation": "Elles complètent peu à peu l’usage du charbon.",
           "hint": "Observe le contexte et les mots importants.",
-          "context": "Électricité et pétrole",
-          "id": "h2-industrie-6-26"
+          "context": "Document de départ de la partie 3 : les légendes des cinq dates n’étaient pas lisibles. La partie 4 fournit désormais les correspondances du cahier. Électricité et pétrole",
+          "id": "h2-industrie-6-26",
+          "skill": "industrie"
         },
         {
           "type": "choice",
@@ -1922,7 +1949,8 @@
           ],
           "explanation": "L’évolution est progressive.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-27"
+          "id": "h2-industrie-6-27",
+          "skill": "transports"
         },
         {
           "type": "choice",
@@ -1934,7 +1962,8 @@
           ],
           "explanation": "Les nouveaux transports facilitent et accélèrent les déplacements.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-28"
+          "id": "h2-industrie-6-28",
+          "skill": "transports"
         },
         {
           "type": "choice",
@@ -1946,7 +1975,8 @@
           ],
           "explanation": "Les machines permettent des quantités plus importantes.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-29"
+          "id": "h2-industrie-6-29",
+          "skill": "industrie"
         },
         {
           "type": "choice",
@@ -1958,9 +1988,2759 @@
           ],
           "explanation": "Les correspondances ne sont pas visibles.",
           "hint": "Appuie-toi sur les informations précises du cours.",
-          "id": "h2-industrie-6-30"
+          "id": "h2-industrie-6-30",
+          "skill": "industrie",
+          "context": "Document de départ de la partie 3 : les légendes des cinq dates n’étaient pas lisibles. La partie 4 fournit désormais les correspondances du cahier."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pourquoi la machine à vapeur est-elle une invention révolutionnaire ?",
+          "options": [
+            "Elle fonctionne grâce à l’électricité.",
+            "Elle permet de créer un mouvement sans force humaine ou animale.",
+            "Elle remplace l’eau par du charbon."
+          ],
+          "answer": "Elle permet de créer un mouvement sans force humaine ou animale.",
+          "explanation": "Elle crée un mouvement sans force humaine ou animale.",
+          "id": "h2-general-vapeur-001",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle puissance peut-elle fournir ?",
+          "options": [
+            "Une puissance très faible.",
+            "Une puissance moyenne.",
+            "Une très grande puissance."
+          ],
+          "answer": "Une très grande puissance.",
+          "explanation": "Elle peut fournir une très grande puissance.",
+          "id": "h2-general-vapeur-002",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "En quelle année Watt fait-il breveter son amélioration de la machine à vapeur ?",
+          "options": [
+            "1769",
+            "1830",
+            "1863"
+          ],
+          "answer": "1769",
+          "explanation": "Watt fait breveter son condenseur séparé en 1769 ; la machine à vapeur existait déjà avant lui.",
+          "id": "h2-general-vapeur-003",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "À partir de quelle période se développe-t-elle ?",
+          "options": [
+            "Au début du XVIIIᵉ siècle.",
+            "Au début du XIXᵉ siècle.",
+            "Au début du XXᵉ siècle."
+          ],
+          "answer": "Au début du XIXᵉ siècle.",
+          "explanation": "Elle se développe à partir du début du XIXᵉ siècle.",
+          "id": "h2-general-vapeur-004",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "La machine à vapeur a besoin de la force d’un animal pour fonctionner.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": "Faux",
+          "explanation": "La vapeur fait fonctionner le mécanisme sans force animale.",
+          "id": "h2-general-vapeur-005",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle peut fournir une très grande puissance.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": "Vrai",
+          "explanation": "La machine peut fournir une très grande puissance.",
+          "id": "h2-general-vapeur-006",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle se développe à partir du début du XIXᵉ siècle.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": "Vrai",
+          "explanation": "Son développement commence au début du XIXᵉ siècle.",
+          "id": "h2-general-vapeur-007",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le charbon sert à chauffer l’eau.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": "Vrai",
+          "explanation": "Le charbon brûle et produit la chaleur qui chauffe l’eau.",
+          "id": "h2-general-vapeur-008",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "La machine à vapeur a été inventée en 1863.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": "Faux",
+          "explanation": "Newcomen développe une machine en 1712 ; Watt fait breveter son amélioration en 1769.",
+          "id": "h2-general-vapeur-009",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "text",
+          "prompt": "Quel élément de la machine à vapeur correspond à cette définition ?",
+          "context": "Brûle pour produire de la chaleur.",
+          "answer": "Charbon",
+          "explanation": "Charbon : Brûle pour produire de la chaleur.",
+          "id": "h2-general-vapeur-010",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "text",
+          "prompt": "Quel élément de la machine à vapeur correspond à cette définition ?",
+          "context": "Est chauffée pour produire de la vapeur.",
+          "answer": "Eau",
+          "explanation": "Eau : Est chauffée pour produire de la vapeur.",
+          "id": "h2-general-vapeur-011",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "text",
+          "prompt": "Quel élément de la machine à vapeur correspond à cette définition ?",
+          "context": "Exerce une pression qui met le mécanisme en mouvement.",
+          "answer": "Vapeur",
+          "explanation": "Vapeur : Exerce une pression qui met le mécanisme en mouvement.",
+          "id": "h2-general-vapeur-012",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "text",
+          "prompt": "Quel élément de la machine à vapeur correspond à cette définition ?",
+          "context": "Se déplace sous l’action de la vapeur.",
+          "answer": "Piston",
+          "explanation": "Piston : Se déplace sous l’action de la vapeur.",
+          "id": "h2-general-vapeur-013",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "text",
+          "prompt": "Quel élément de la machine à vapeur correspond à cette définition ?",
+          "context": "Transmet le mouvement à la roue.",
+          "answer": "Bielle",
+          "explanation": "Bielle : Transmet le mouvement à la roue.",
+          "id": "h2-general-vapeur-014",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "text",
+          "prompt": "Quel élément de la machine à vapeur correspond à cette définition ?",
+          "context": "Tourne grâce au mouvement transmis par le mécanisme.",
+          "answer": "Roue",
+          "explanation": "Roue : Tourne grâce au mouvement transmis par le mécanisme.",
+          "id": "h2-general-vapeur-015",
+          "skill": "vapeur",
+          "hint": "Relis les repères de cette partie de la leçon."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel transport est associé à 1804 dans le rappel ?",
+          "answer": "Le train",
+          "options": [
+            "Le train",
+            "L’automobile",
+            "Le bateau à vapeur"
+          ],
+          "explanation": "Le cours associe le train à 1804.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-001",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "En quelle année Fulton inaugure-t-il son service de bateau à vapeur sur l’Hudson ?",
+          "answer": "1807",
+          "options": [
+            "1807",
+            "1804",
+            "1886"
+          ],
+          "explanation": "En 1807, Fulton inaugure son service de bateau à vapeur sur l’Hudson. Des essais de bateaux à vapeur ont eu lieu avant cette date.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-002",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "En quelle année Benz dépose-t-il son brevet automobile ?",
+          "answer": "1886",
+          "options": [
+            "1886",
+            "1807",
+            "1804"
+          ],
+          "explanation": "Benz dépose son brevet automobile en 1886.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-003",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle invention fait fonctionner les premières locomotives présentées ?",
+          "answer": "La machine à vapeur",
+          "options": [
+            "La machine à vapeur",
+            "La force d’un cheval",
+            "La voile seule"
+          ],
+          "explanation": "Les locomotives étudiées utilisent la machine à vapeur.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-004",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel transport circule sur des rails ?",
+          "answer": "Le train",
+          "options": [
+            "Le train",
+            "Le bateau à vapeur",
+            "L’automobile"
+          ],
+          "explanation": "Le train relève du chemin de fer : il circule sur des rails.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-005",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel moyen de transport correspond au transport maritime étudié ?",
+          "answer": "Le bateau à vapeur",
+          "options": [
+            "Le bateau à vapeur",
+            "Le train",
+            "La voiture à chevaux"
+          ],
+          "explanation": "Le transport maritime désigne le transport par mer.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-006",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel transport mentionné ne possède pas de date à mémoriser ici ?",
+          "answer": "L’avion",
+          "options": [
+            "L’avion",
+            "Le train",
+            "L’automobile"
+          ],
+          "explanation": "Le cours mentionne l’avion sans demander de retenir une date.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-007",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "À quel siècle appartiennent 1804, 1807 et 1886 ?",
+          "answer": "Au XIXᵉ siècle",
+          "options": [
+            "Au XIXᵉ siècle",
+            "Au XVIIIᵉ siècle",
+            "Au XXᵉ siècle"
+          ],
+          "explanation": "Ces trois dates appartiennent au XIXᵉ siècle.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-008",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel couple respecte les repères du cours ?",
+          "answer": "Train — 1804",
+          "options": [
+            "Train — 1804",
+            "Train — 1886",
+            "Train — 1807"
+          ],
+          "explanation": "Le repère donné pour le train est 1804.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-009",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle association est correcte pour 1807 ?",
+          "answer": "Bateau à vapeur — 1807",
+          "options": [
+            "Bateau à vapeur — 1807",
+            "Automobile — 1807",
+            "Avion — 1807"
+          ],
+          "explanation": "1807 correspond au bateau à vapeur selon le cours.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-010",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel événement automobile est associé à 1886 ?",
+          "answer": "Le dépôt du brevet automobile de Benz",
+          "options": [
+            "Le dépôt du brevet automobile de Benz",
+            "Le repère du train",
+            "Le repère du bateau à vapeur"
+          ],
+          "explanation": "La date de 1886 est associée à l’automobile.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-011",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot désigne ce qui concerne le chemin de fer ?",
+          "answer": "Ferroviaire",
+          "options": [
+            "Ferroviaire",
+            "Maritime",
+            "Animal"
+          ],
+          "explanation": "Ferroviaire signifie « qui concerne le chemin de fer ».",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-012",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot désigne le transport par mer ?",
+          "answer": "Maritime",
+          "options": [
+            "Maritime",
+            "Ferroviaire",
+            "Fermier"
+          ],
+          "explanation": "Maritime renvoie à la mer.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-013",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Parmi ces inventions datées, laquelle a le repère le plus ancien ?",
+          "answer": "Le train",
+          "options": [
+            "Le train",
+            "Le bateau à vapeur",
+            "L’automobile"
+          ],
+          "explanation": "1804 vient avant 1807 et 1886.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-014",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel repère vient entre 1804 et 1886 ?",
+          "answer": "1807 : bateau à vapeur",
+          "options": [
+            "1807 : bateau à vapeur",
+            "1886 : automobile",
+            "Une date de l’avion à apprendre"
+          ],
+          "explanation": "1807 se situe entre les deux autres dates du cours.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-015",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel repère est le plus récent des trois dates à apprendre ?",
+          "answer": "1886 : automobile",
+          "options": [
+            "1886 : automobile",
+            "1804 : train",
+            "1807 : bateau à vapeur"
+          ],
+          "explanation": "1886 est la plus récente des trois dates indiquées.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-016",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Qu’est-ce qu’une locomotive à vapeur ?",
+          "answer": "Une machine de traction du chemin de fer utilisant la vapeur",
+          "options": [
+            "Une machine de traction du chemin de fer utilisant la vapeur",
+            "Un bateau qui navigue uniquement à la voile",
+            "Une voiture tirée par des chevaux"
+          ],
+          "explanation": "La locomotive étudiée utilise la vapeur pour le transport ferroviaire.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-017",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel moyen de déplacement voit-on dans les documents sur les anciens transports ?",
+          "answer": "Une voiture tirée par des chevaux",
+          "options": [
+            "Une voiture tirée par des chevaux",
+            "Un avion avec une date à apprendre",
+            "Une automobile à vapeur datée de 1804"
+          ],
+          "explanation": "Les documents montrent d’anciennes voitures tirées par des chevaux.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-018",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle force permettait de tirer ces anciennes voitures ?",
+          "answer": "La force animale",
+          "options": [
+            "La force animale",
+            "La force d’un réseau ferré",
+            "La force du commerce"
+          ],
+          "explanation": "Ces voitures étaient tirées par des chevaux.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-019",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelles deux formes de transport connaissent un essor rapide ?",
+          "answer": "Ferroviaire et maritime",
+          "options": [
+            "Ferroviaire et maritime",
+            "Uniquement les voitures à chevaux",
+            "Uniquement les déplacements à pied"
+          ],
+          "explanation": "Le cours insiste sur l’essor du chemin de fer et du transport maritime.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-020",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel véhicule permet de reconnaître une scène ferroviaire ?",
+          "answer": "Une locomotive sur des rails",
+          "options": [
+            "Une locomotive sur des rails",
+            "Un bateau sur la mer",
+            "Une voiture à chevaux sans rails"
+          ],
+          "explanation": "Une locomotive sur des rails renvoie au chemin de fer.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-021",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle scène illustre le développement maritime ?",
+          "answer": "Un bateau à vapeur transportant des marchandises",
+          "options": [
+            "Un bateau à vapeur transportant des marchandises",
+            "Une locomotive sur une voie ferrée",
+            "Une voiture à chevaux dans une rue"
+          ],
+          "explanation": "Le bateau à vapeur illustre le transport maritime.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-022",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle affirmation respecte le rôle de la vapeur ?",
+          "answer": "Elle favorise le développement de nouveaux transports",
+          "options": [
+            "Elle favorise le développement de nouveaux transports",
+            "Elle supprime immédiatement les chevaux",
+            "Elle empêche le transport de marchandises"
+          ],
+          "explanation": "La vapeur contribue au développement des transports étudiés.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-023",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Que faut-il faire pour l’avion dans cette partie du cours ?",
+          "answer": "Retenir qu’il est mentionné, sans lui inventer une date",
+          "options": [
+            "Retenir qu’il est mentionné, sans lui inventer une date",
+            "Apprendre obligatoirement 1804 pour l’avion",
+            "Remplacer la date de l’automobile par celle de l’avion"
+          ],
+          "explanation": "Aucune date de l’avion n’est demandée dans cette partie.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-024",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle liste réunit les trois transports associés à des dates ?",
+          "answer": "Train, bateau à vapeur, automobile",
+          "options": [
+            "Train, bateau à vapeur, automobile",
+            "Train, avion, voiture à chevaux",
+            "Bateau à vapeur, avion, marche à pied"
+          ],
+          "explanation": "Les trois repères datés sont le train, le bateau à vapeur et l’automobile.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-025",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Une carte montre des lignes de chemin de fer : quel réseau représente-t-elle ?",
+          "answer": "Le réseau ferroviaire",
+          "options": [
+            "Le réseau ferroviaire",
+            "Le réseau maritime",
+            "Le réseau des voitures à chevaux"
+          ],
+          "explanation": "Des lignes de chemin de fer forment un réseau ferroviaire.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-026",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Comment faut-il comprendre le mot « essor » dans la leçon ?",
+          "answer": "Un développement rapide",
+          "options": [
+            "Un développement rapide",
+            "Une disparition totale",
+            "Un ralentissement imposé"
+          ],
+          "explanation": "L’essor des transports signifie leur développement rapide.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-027",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel rapprochement est juste ?",
+          "answer": "Bateau à vapeur et transport maritime",
+          "options": [
+            "Bateau à vapeur et transport maritime",
+            "Automobile et transport maritime",
+            "Train et transport maritime"
+          ],
+          "explanation": "Le bateau à vapeur est associé au transport par mer.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-028",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel rapprochement est faux ?",
+          "answer": "Le train est un transport maritime",
+          "options": [
+            "Le train est un transport maritime",
+            "Le train relève du chemin de fer",
+            "Le bateau à vapeur illustre le transport maritime"
+          ],
+          "explanation": "Le train est ferroviaire, et non maritime.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-029",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Que peut-on conclure des repères 1804, 1807 et 1886 ?",
+          "answer": "Plusieurs transports apparaissent ou se développent au XIXᵉ siècle",
+          "options": [
+            "Plusieurs transports apparaissent ou se développent au XIXᵉ siècle",
+            "Tous les transports apparaissent le même jour",
+            "Les anciens transports disparaissent immédiatement"
+          ],
+          "explanation": "Les repères montrent plusieurs évolutions au cours du XIXᵉ siècle, sans disparition immédiate des anciens moyens.",
+          "hint": "Relis le contexte et les repères du cours.",
+          "id": "h2-general-transports-030",
+          "skill": "transports"
+        },
+        {
+          "type": "choice",
+          "prompt": "Que permettent les nouvelles machines liées à la vapeur ?",
+          "answer": "Fabriquer plus vite et en plus grande quantité",
+          "options": [
+            "Fabriquer plus vite et en plus grande quantité",
+            "Fabriquer obligatoirement moins",
+            "Arrêter toute fabrication"
+          ],
+          "explanation": "Les machines accélèrent la fabrication et augmentent les quantités.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-001",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Comment appelle-t-on les grands bâtiments où les machines sont regroupées ?",
+          "answer": "Les usines",
+          "options": [
+            "Les usines",
+            "Les préfectures",
+            "Les salles de classe"
+          ],
+          "explanation": "Les premières usines regroupent les machines.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-002",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle ressource est nécessaire en très grande quantité aux machines étudiées ?",
+          "answer": "Le charbon",
+          "options": [
+            "Le charbon",
+            "Les crayons",
+            "Le papier"
+          ],
+          "explanation": "Le cours insiste sur les énormes besoins de charbon.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-003",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Comment la production évolue-t-elle ?",
+          "answer": "Elle augmente très vite",
+          "options": [
+            "Elle augmente très vite",
+            "Elle disparaît",
+            "Elle reste nécessairement identique"
+          ],
+          "explanation": "Les nouvelles machines entraînent une forte augmentation de la production.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-004",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "À partir de quelle date les nouvelles énergies se développent-elles aux côtés du charbon ?",
+          "answer": "1880",
+          "options": [
+            "1880",
+            "1804",
+            "1769"
+          ],
+          "explanation": "Le repère donné pour la transition énergétique est 1880.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-005",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelles énergies complètent progressivement l’usage du charbon ?",
+          "answer": "L’électricité et le pétrole",
+          "options": [
+            "L’électricité et le pétrole",
+            "La craie et le papier",
+            "Uniquement la force des chevaux"
+          ],
+          "explanation": "Le cours cite ensemble l’électricité et le pétrole.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-006",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Que signifie « peu à peu » dans le cours ?",
+          "answer": "Progressivement",
+          "options": [
+            "Progressivement",
+            "Immédiatement dans toutes les usines",
+            "Sans aucun changement"
+          ],
+          "explanation": "Le développement des nouvelles énergies n’est pas immédiat ni total.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-007",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle invention permet le développement des machines présentées ?",
+          "answer": "La machine à vapeur",
+          "options": [
+            "La machine à vapeur",
+            "La calculatrice",
+            "Le taille-crayon"
+          ],
+          "explanation": "Le cours relie les nouvelles machines à la machine à vapeur.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-008",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel effet concerne la durée de fabrication ?",
+          "answer": "La fabrication devient plus rapide",
+          "options": [
+            "La fabrication devient plus rapide",
+            "Les trajets deviennent tous plus longs",
+            "La fabrication est interdite"
+          ],
+          "explanation": "Fabriquer plus vite est l’un des effets cités.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-009",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel effet concerne les quantités fabriquées ?",
+          "answer": "Elles deviennent plus importantes",
+          "options": [
+            "Elles deviennent plus importantes",
+            "Elles deviennent forcément nulles",
+            "Elles cessent d’exister"
+          ],
+          "explanation": "Les machines permettent de fabriquer en plus grande quantité.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-010",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Une grande quantité d’objets peut être fabriquée plus vite : que montre ce cas ?",
+          "answer": "L’effet des nouvelles machines sur la production",
+          "options": [
+            "L’effet des nouvelles machines sur la production",
+            "La disparition des machines",
+            "L’absence de transformation industrielle"
+          ],
+          "explanation": "Le cas réunit les deux effets : rapidité et quantité.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-011",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Des machines sont réunies dans un grand bâtiment. De quoi s’agit-il ?",
+          "answer": "D’une usine",
+          "options": [
+            "D’une usine",
+            "D’une région",
+            "D’une préfecture"
+          ],
+          "explanation": "L’usine est le bâtiment où les machines sont regroupées.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-012",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Pourquoi faut-il beaucoup de charbon ?",
+          "answer": "Pour faire fonctionner les machines",
+          "options": [
+            "Pour faire fonctionner les machines",
+            "Pour écrire les nombres en lettres",
+            "Pour empêcher les machines de fonctionner"
+          ],
+          "explanation": "Le charbon est une ressource énergétique nécessaire aux machines étudiées.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-013",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel terme désigne ce qui est fabriqué et son volume dans cette leçon ?",
+          "answer": "La production",
+          "options": [
+            "La production",
+            "La préfecture",
+            "La terminaison"
+          ],
+          "explanation": "La production augmente grâce aux nouvelles machines.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-014",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle phrase respecte la transition de 1880 ?",
+          "answer": "Les nouvelles énergies se développent progressivement",
+          "options": [
+            "Les nouvelles énergies se développent progressivement",
+            "Le charbon disparaît partout le même jour",
+            "L’électricité n’est jamais citée"
+          ],
+          "explanation": "Le mot progressivement respecte « peu à peu ».",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-015",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle énergie est citée avec le pétrole ?",
+          "answer": "L’électricité",
+          "options": [
+            "L’électricité",
+            "La craie",
+            "Le papier"
+          ],
+          "explanation": "L’électricité et le pétrole sont les deux énergies nouvelles citées.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-016",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle énergie est citée avec l’électricité ?",
+          "answer": "Le pétrole",
+          "options": [
+            "Le pétrole",
+            "Le carton",
+            "La gomme"
+          ],
+          "explanation": "L’électricité est associée au pétrole dans le cours.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-017",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel combustible reste très utilisé malgré le développement des nouvelles énergies ?",
+          "answer": "Le charbon",
+          "options": [
+            "Le charbon",
+            "Le papier des cahiers",
+            "Le plastique des règles"
+          ],
+          "explanation": "Le charbon reste très utilisé tandis que l’électricité et le pétrole se développent.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-018",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "À quel siècle appartient la révolution industrielle étudiée ?",
+          "answer": "Au XIXᵉ siècle",
+          "options": [
+            "Au XIXᵉ siècle",
+            "Au XXIᵉ siècle",
+            "Au XVe siècle"
+          ],
+          "explanation": "La leçon porte sur les révolutions du XIXᵉ siècle.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-019",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel résumé correspond aux premières usines ?",
+          "answer": "De grands bâtiments regroupant des machines",
+          "options": [
+            "De grands bâtiments regroupant des machines",
+            "De simples listes de villes",
+            "Des bâtiments sans aucune machine"
+          ],
+          "explanation": "Le regroupement de machines caractérise les premières usines dans le cours.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-020",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle affirmation sur 1880 est trop catégorique ?",
+          "answer": "Toutes les usines abandonnent immédiatement le charbon",
+          "options": [
+            "Toutes les usines abandonnent immédiatement le charbon",
+            "La transition commence à partir de 1880",
+            "Le changement se fait peu à peu"
+          ],
+          "explanation": "Le cours décrit une transition progressive.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-021",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel lien est donné entre vapeur et industrie ?",
+          "answer": "La vapeur permet de développer de nouvelles machines",
+          "options": [
+            "La vapeur permet de développer de nouvelles machines",
+            "La vapeur interdit la fabrication",
+            "La vapeur fait disparaître les usines"
+          ],
+          "explanation": "La machine à vapeur accompagne le développement des machines de fabrication.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-022",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel changement est associé au développement des machines ?",
+          "answer": "Une forte hausse de la production",
+          "options": [
+            "Une forte hausse de la production",
+            "Une absence totale de production",
+            "Une baisse obligatoire de toutes les quantités"
+          ],
+          "explanation": "La production augmente très vite.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-023",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "La fiche cite 1832 sans invention lisible. Que faut-il faire ?",
+          "answer": "Ne pas inventer le nom correspondant",
+          "options": [
+            "Ne pas inventer le nom correspondant",
+            "Choisir au hasard une invention",
+            "Attribuer obligatoirement cette date au train"
+          ],
+          "explanation": "La correspondance n’est pas visible et ne doit pas être inventée.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-024",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Peut-on attribuer un nom précis d’invention à 1895 avec cette fiche seule ?",
+          "answer": "Non, le nom n’est pas visible",
+          "options": [
+            "Non, le nom n’est pas visible",
+            "Oui, il faut le deviner",
+            "Oui, le cours donne tous les noms"
+          ],
+          "explanation": "Les noms des inventions correspondant aux cinq dates ne sont pas visibles.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-025",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Que montrent les nombreuses inventions citées au XIXᵉ siècle ?",
+          "answer": "Une période d’inventions révolutionnaires",
+          "options": [
+            "Une période d’inventions révolutionnaires",
+            "L’absence de toute invention",
+            "L’arrêt des transformations"
+          ],
+          "explanation": "Le cours évoque de nombreuses inventions révolutionnaires.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-026",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quelle liste contient uniquement les trois sources d’énergie de cette partie ?",
+          "answer": "Charbon, électricité, pétrole",
+          "options": [
+            "Charbon, électricité, pétrole",
+            "Charbon, cahier, pétrole",
+            "Électricité, règle, crayon"
+          ],
+          "explanation": "Les trois sources étudiées sont le charbon, l’électricité et le pétrole.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-027",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Une usine fabrique davantage grâce à ses machines : quel mot convient ?",
+          "answer": "La production augmente",
+          "options": [
+            "La production augmente",
+            "La production disparaît",
+            "Le bâtiment devient une préfecture"
+          ],
+          "explanation": "La hausse de la quantité fabriquée est une augmentation de la production.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-028",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Que faut-il éviter à propos de 1839, 1876 et 1885 ?",
+          "answer": "Leur attribuer des inventions non lisibles",
+          "options": [
+            "Leur attribuer des inventions non lisibles",
+            "Retenir qu’elles figurent sur la fiche",
+            "Dire que les noms correspondants ne sont pas visibles"
+          ],
+          "explanation": "Les dates visibles ne suffisent pas à identifier les inventions.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-029",
+          "context": "Document de départ de la partie 3 : les légendes des cinq dates n’étaient pas lisibles. La partie 4 fournit désormais les correspondances du cahier.",
+          "skill": "industrie"
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel enchaînement résume les informations ?",
+          "answer": "Vapeur → nouvelles machines → production accrue",
+          "options": [
+            "Vapeur → nouvelles machines → production accrue",
+            "Production accrue → disparition obligatoire des machines",
+            "Usines → absence de machines"
+          ],
+          "explanation": "La vapeur permet de nouvelles machines et la production augmente.",
+          "hint": "Appuie-toi sur les informations précises du cours.",
+          "id": "h2-general-industrie-030",
+          "skill": "industrie"
+        },
+        {
+          "invention": "pascaline",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Pascaline ?",
+          "answer": "1642",
+          "explanation": "Pascaline : 1642 (repère de la fiche).",
+          "id": "h2-general-inventions-001",
+          "skill": "inventions"
+        },
+        {
+          "invention": "pile",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Pile électrique ?",
+          "answer": "1799",
+          "explanation": "Pile électrique : 1799 (repère de la fiche).",
+          "id": "h2-general-inventions-002",
+          "skill": "inventions"
+        },
+        {
+          "invention": "telegraphe",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Télégraphe ?",
+          "answer": "1832",
+          "explanation": "Télégraphe : 1832 (repère de la fiche).",
+          "id": "h2-general-inventions-003",
+          "skill": "inventions"
+        },
+        {
+          "invention": "photo",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Photographie / premier appareil photo ?",
+          "answer": "1839",
+          "explanation": "Photographie / premier appareil photo : 1839 (repère de la fiche).",
+          "id": "h2-general-inventions-004",
+          "skill": "inventions"
+        },
+        {
+          "invention": "morse",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Télégraphe en morse ?",
+          "answer": "1840",
+          "explanation": "Télégraphe en morse : 1840 (repère de la fiche).",
+          "id": "h2-general-inventions-005",
+          "skill": "inventions"
+        },
+        {
+          "invention": "dynamo",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Dynamo ?",
+          "answer": "1870",
+          "explanation": "Dynamo : 1870 (repère de la fiche).",
+          "id": "h2-general-inventions-006",
+          "skill": "inventions"
+        },
+        {
+          "invention": "telephone",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Téléphone ?",
+          "answer": "1876",
+          "explanation": "Téléphone : 1876 (repère de la fiche).",
+          "id": "h2-general-inventions-007",
+          "skill": "inventions"
+        },
+        {
+          "invention": "phonographe",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Phonographe ?",
+          "answer": "1877",
+          "explanation": "Phonographe : 1877 (repère de la fiche).",
+          "id": "h2-general-inventions-008",
+          "skill": "inventions"
+        },
+        {
+          "invention": "vaccin",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Vaccin contre la rage (Pasteur) ?",
+          "answer": "1885",
+          "explanation": "Vaccin contre la rage (Pasteur) : 1885 (repère de la fiche).",
+          "id": "h2-general-inventions-009",
+          "skill": "inventions"
+        },
+        {
+          "invention": "cinema",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Cinématographe / cinéma ?",
+          "answer": "1895",
+          "explanation": "Cinématographe / cinéma : 1895 (repère de la fiche).",
+          "id": "h2-general-inventions-010",
+          "skill": "inventions"
+        },
+        {
+          "invention": "television",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle année est retenue pour : Première télévision ?",
+          "answer": "1931",
+          "explanation": "Première télévision : 1931 (repère de la fiche).",
+          "id": "h2-general-inventions-011",
+          "skill": "inventions"
+        },
+        {
+          "invention": "pascaline",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1642 ?",
+          "answer": "Pascaline",
+          "aliases": [
+            "Pascaline",
+            "machine à calculer",
+            "machine à calculer de Pascal",
+            "calculatrice de Pascal",
+            "la Pascaline",
+            "la machine à calculer",
+            "la machine à calculer de Pascal",
+            "la calculatrice de Pascal",
+            "le Pascaline",
+            "le machine à calculer",
+            "le machine à calculer de Pascal",
+            "le calculatrice de Pascal",
+            "une Pascaline",
+            "une machine à calculer",
+            "une machine à calculer de Pascal",
+            "une calculatrice de Pascal",
+            "un Pascaline",
+            "un machine à calculer",
+            "un machine à calculer de Pascal",
+            "un calculatrice de Pascal"
+          ],
+          "explanation": "1642 : Pascaline.",
+          "id": "h2-general-inventions-012",
+          "skill": "inventions"
+        },
+        {
+          "invention": "pile",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1799 ?",
+          "answer": "Pile électrique",
+          "aliases": [
+            "Pile électrique",
+            "pile",
+            "pile de Volta",
+            "pile voltaïque",
+            "la Pile électrique",
+            "la pile",
+            "la pile de Volta",
+            "la pile voltaïque",
+            "le Pile électrique",
+            "le pile",
+            "le pile de Volta",
+            "le pile voltaïque",
+            "une Pile électrique",
+            "une pile",
+            "une pile de Volta",
+            "une pile voltaïque",
+            "un Pile électrique",
+            "un pile",
+            "un pile de Volta",
+            "un pile voltaïque"
+          ],
+          "explanation": "1799 : Pile électrique.",
+          "id": "h2-general-inventions-013",
+          "skill": "inventions"
+        },
+        {
+          "invention": "telegraphe",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1832 ?",
+          "answer": "Télégraphe",
+          "aliases": [
+            "Télégraphe",
+            "télégraphe électrique",
+            "la Télégraphe",
+            "la télégraphe électrique",
+            "le Télégraphe",
+            "le télégraphe électrique",
+            "une Télégraphe",
+            "une télégraphe électrique",
+            "un Télégraphe",
+            "un télégraphe électrique"
+          ],
+          "explanation": "1832 : Télégraphe.",
+          "id": "h2-general-inventions-014",
+          "skill": "inventions"
+        },
+        {
+          "invention": "photo",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1839 ?",
+          "answer": "Photographie / premier appareil photo",
+          "aliases": [
+            "Photographie / premier appareil photo",
+            "photographie",
+            "photo",
+            "appareil photo",
+            "premier appareil photo",
+            "appareil photographique",
+            "daguerréotype",
+            "la Photographie / premier appareil photo",
+            "la photographie",
+            "la photo",
+            "la appareil photo",
+            "la premier appareil photo",
+            "la appareil photographique",
+            "la daguerréotype",
+            "le Photographie / premier appareil photo",
+            "le photographie",
+            "le photo",
+            "le appareil photo",
+            "le premier appareil photo",
+            "le appareil photographique",
+            "le daguerréotype",
+            "une Photographie / premier appareil photo",
+            "une photographie",
+            "une photo",
+            "une appareil photo",
+            "une premier appareil photo",
+            "une appareil photographique",
+            "une daguerréotype",
+            "un Photographie / premier appareil photo",
+            "un photographie",
+            "un photo",
+            "un appareil photo",
+            "un premier appareil photo",
+            "un appareil photographique",
+            "un daguerréotype"
+          ],
+          "explanation": "1839 : Photographie / premier appareil photo.",
+          "id": "h2-general-inventions-015",
+          "skill": "inventions"
+        },
+        {
+          "invention": "morse",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1840 ?",
+          "answer": "Télégraphe en morse",
+          "aliases": [
+            "Télégraphe en morse",
+            "télégraphe morse",
+            "télégraphe de Morse",
+            "télégraphe en code morse",
+            "la Télégraphe en morse",
+            "la télégraphe morse",
+            "la télégraphe de Morse",
+            "la télégraphe en code morse",
+            "le Télégraphe en morse",
+            "le télégraphe morse",
+            "le télégraphe de Morse",
+            "le télégraphe en code morse",
+            "une Télégraphe en morse",
+            "une télégraphe morse",
+            "une télégraphe de Morse",
+            "une télégraphe en code morse",
+            "un Télégraphe en morse",
+            "un télégraphe morse",
+            "un télégraphe de Morse",
+            "un télégraphe en code morse"
+          ],
+          "explanation": "1840 : Télégraphe en morse.",
+          "id": "h2-general-inventions-016",
+          "skill": "inventions"
+        },
+        {
+          "invention": "dynamo",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1870 ?",
+          "answer": "Dynamo",
+          "aliases": [
+            "Dynamo",
+            "dynamo électrique",
+            "machine dynamoélectrique",
+            "la Dynamo",
+            "la dynamo électrique",
+            "la machine dynamoélectrique",
+            "le Dynamo",
+            "le dynamo électrique",
+            "le machine dynamoélectrique",
+            "une Dynamo",
+            "une dynamo électrique",
+            "une machine dynamoélectrique",
+            "un Dynamo",
+            "un dynamo électrique",
+            "un machine dynamoélectrique"
+          ],
+          "explanation": "1870 : Dynamo.",
+          "id": "h2-general-inventions-017",
+          "skill": "inventions"
+        },
+        {
+          "invention": "telephone",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1876 ?",
+          "answer": "Téléphone",
+          "aliases": [
+            "Téléphone",
+            "téléphone de Bell",
+            "la Téléphone",
+            "la téléphone de Bell",
+            "le Téléphone",
+            "le téléphone de Bell",
+            "une Téléphone",
+            "une téléphone de Bell",
+            "un Téléphone",
+            "un téléphone de Bell"
+          ],
+          "explanation": "1876 : Téléphone.",
+          "id": "h2-general-inventions-018",
+          "skill": "inventions"
+        },
+        {
+          "invention": "phonographe",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1877 ?",
+          "answer": "Phonographe",
+          "aliases": [
+            "Phonographe",
+            "phonographe d’Edison",
+            "la Phonographe",
+            "la phonographe d’Edison",
+            "le Phonographe",
+            "le phonographe d’Edison",
+            "une Phonographe",
+            "une phonographe d’Edison",
+            "un Phonographe",
+            "un phonographe d’Edison"
+          ],
+          "explanation": "1877 : Phonographe.",
+          "id": "h2-general-inventions-019",
+          "skill": "inventions"
+        },
+        {
+          "invention": "vaccin",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1885 ?",
+          "answer": "Vaccin contre la rage (Pasteur)",
+          "aliases": [
+            "Vaccin contre la rage (Pasteur)",
+            "vaccin contre la rage",
+            "vaccin de Pasteur contre la rage",
+            "vaccin antirabique",
+            "vaccin de Pasteur",
+            "la Vaccin contre la rage (Pasteur)",
+            "la vaccin contre la rage",
+            "la vaccin de Pasteur contre la rage",
+            "la vaccin antirabique",
+            "la vaccin de Pasteur",
+            "le Vaccin contre la rage (Pasteur)",
+            "le vaccin contre la rage",
+            "le vaccin de Pasteur contre la rage",
+            "le vaccin antirabique",
+            "le vaccin de Pasteur",
+            "une Vaccin contre la rage (Pasteur)",
+            "une vaccin contre la rage",
+            "une vaccin de Pasteur contre la rage",
+            "une vaccin antirabique",
+            "une vaccin de Pasteur",
+            "un Vaccin contre la rage (Pasteur)",
+            "un vaccin contre la rage",
+            "un vaccin de Pasteur contre la rage",
+            "un vaccin antirabique",
+            "un vaccin de Pasteur"
+          ],
+          "explanation": "1885 : Vaccin contre la rage (Pasteur).",
+          "id": "h2-general-inventions-020",
+          "skill": "inventions"
+        },
+        {
+          "invention": "cinema",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1895 ?",
+          "answer": "Cinématographe / cinéma",
+          "aliases": [
+            "Cinématographe / cinéma",
+            "cinématographe",
+            "cinéma",
+            "cinématographe Lumière",
+            "cinématographe des frères Lumière",
+            "la Cinématographe / cinéma",
+            "la cinématographe",
+            "la cinéma",
+            "la cinématographe Lumière",
+            "la cinématographe des frères Lumière",
+            "le Cinématographe / cinéma",
+            "le cinématographe",
+            "le cinéma",
+            "le cinématographe Lumière",
+            "le cinématographe des frères Lumière",
+            "une Cinématographe / cinéma",
+            "une cinématographe",
+            "une cinéma",
+            "une cinématographe Lumière",
+            "une cinématographe des frères Lumière",
+            "un Cinématographe / cinéma",
+            "un cinématographe",
+            "un cinéma",
+            "un cinématographe Lumière",
+            "un cinématographe des frères Lumière"
+          ],
+          "explanation": "1895 : Cinématographe / cinéma.",
+          "id": "h2-general-inventions-021",
+          "skill": "inventions"
+        },
+        {
+          "invention": "television",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "Quelle invention correspond à 1931 ?",
+          "answer": "Première télévision",
+          "aliases": [
+            "Première télévision",
+            "télévision",
+            "télé",
+            "premier téléviseur",
+            "téléviseur",
+            "la Première télévision",
+            "la télévision",
+            "la télé",
+            "la premier téléviseur",
+            "la téléviseur",
+            "le Première télévision",
+            "le télévision",
+            "le télé",
+            "le premier téléviseur",
+            "le téléviseur",
+            "une Première télévision",
+            "une télévision",
+            "une télé",
+            "une premier téléviseur",
+            "une téléviseur",
+            "un Première télévision",
+            "un télévision",
+            "un télé",
+            "un premier téléviseur",
+            "un téléviseur"
+          ],
+          "explanation": "1931 : Première télévision.",
+          "id": "h2-general-inventions-022",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Pascaline ?",
+          "answer": "Effectuer des calculs",
+          "aliases": [
+            "Effectuer des calculs",
+            "calculer",
+            "faire des calculs",
+            "à effectuer des calculs",
+            "à calculer",
+            "à faire des calculs",
+            "sert à effectuer des calculs",
+            "sert à calculer",
+            "sert à faire des calculs",
+            "elle sert à effectuer des calculs",
+            "elle sert à calculer",
+            "elle sert à faire des calculs",
+            "il sert à effectuer des calculs",
+            "il sert à calculer",
+            "il sert à faire des calculs",
+            "cela sert à effectuer des calculs",
+            "cela sert à calculer",
+            "cela sert à faire des calculs"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Pascaline : Effectuer des calculs.",
+          "invention": "pascaline",
+          "id": "h2-general-inventions-023",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : effectuer des calculs ?",
+          "answer": "Pascaline",
+          "aliases": [
+            "Pascaline",
+            "machine à calculer",
+            "machine à calculer de Pascal",
+            "calculatrice de Pascal",
+            "la Pascaline",
+            "la machine à calculer",
+            "la machine à calculer de Pascal",
+            "la calculatrice de Pascal",
+            "le Pascaline",
+            "le machine à calculer",
+            "le machine à calculer de Pascal",
+            "le calculatrice de Pascal",
+            "une Pascaline",
+            "une machine à calculer",
+            "une machine à calculer de Pascal",
+            "une calculatrice de Pascal",
+            "un Pascaline",
+            "un machine à calculer",
+            "un machine à calculer de Pascal",
+            "un calculatrice de Pascal"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Effectuer des calculs : Pascaline.",
+          "invention": "pascaline",
+          "id": "h2-general-inventions-024",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Pile électrique ?",
+          "answer": "Fournir de l’électricité",
+          "aliases": [
+            "Fournir de l’électricité",
+            "Fournir de de l’électricité",
+            "fournir de l’électricité",
+            "fournir de l electricite",
+            "à fournir de l’électricité",
+            "à fournir de de l’électricité",
+            "à fournir de l electricite",
+            "sert à fournir de l’électricité",
+            "sert à fournir de de l’électricité",
+            "sert à fournir de l electricite",
+            "elle sert à fournir de l’électricité",
+            "elle sert à fournir de de l’électricité",
+            "elle sert à fournir de l electricite",
+            "il sert à fournir de l’électricité",
+            "il sert à fournir de de l’électricité",
+            "il sert à fournir de l electricite",
+            "cela sert à fournir de l’électricité",
+            "cela sert à fournir de de l’électricité",
+            "cela sert à fournir de l electricite"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Pile électrique : Fournir de l’électricité.",
+          "invention": "pile",
+          "id": "h2-general-inventions-025",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : fournir de l’électricité ?",
+          "answer": "Pile électrique",
+          "aliases": [
+            "Pile électrique",
+            "pile",
+            "pile de Volta",
+            "pile voltaïque",
+            "la Pile électrique",
+            "la pile",
+            "la pile de Volta",
+            "la pile voltaïque",
+            "le Pile électrique",
+            "le pile",
+            "le pile de Volta",
+            "le pile voltaïque",
+            "une Pile électrique",
+            "une pile",
+            "une pile de Volta",
+            "une pile voltaïque",
+            "un Pile électrique",
+            "un pile",
+            "un pile de Volta",
+            "un pile voltaïque"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Fournir de l’électricité : Pile électrique.",
+          "invention": "pile",
+          "id": "h2-general-inventions-026",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Télégraphe ?",
+          "answer": "Transmettre des messages à distance",
+          "aliases": [
+            "Transmettre des messages à distance",
+            "envoyer des messages à distance",
+            "à transmettre des messages à distance",
+            "à envoyer des messages à distance",
+            "sert à transmettre des messages à distance",
+            "sert à envoyer des messages à distance",
+            "elle sert à transmettre des messages à distance",
+            "elle sert à envoyer des messages à distance",
+            "il sert à transmettre des messages à distance",
+            "il sert à envoyer des messages à distance",
+            "cela sert à transmettre des messages à distance",
+            "cela sert à envoyer des messages à distance"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Télégraphe : Transmettre des messages à distance.",
+          "invention": "telegraphe",
+          "id": "h2-general-inventions-027",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : transmettre des messages à distance ?",
+          "answer": "Télégraphe",
+          "aliases": [
+            "Télégraphe",
+            "télégraphe électrique",
+            "la Télégraphe",
+            "la télégraphe électrique",
+            "le Télégraphe",
+            "le télégraphe électrique",
+            "une Télégraphe",
+            "une télégraphe électrique",
+            "un Télégraphe",
+            "un télégraphe électrique"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Transmettre des messages à distance : Télégraphe.",
+          "invention": "telegraphe",
+          "id": "h2-general-inventions-028",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Photographie / premier appareil photo ?",
+          "answer": "Capturer des images",
+          "aliases": [
+            "Capturer des images",
+            "prendre des photos",
+            "prendre des photographies",
+            "photographier",
+            "à capturer des images",
+            "à prendre des photos",
+            "à prendre des photographies",
+            "à photographier",
+            "sert à capturer des images",
+            "sert à prendre des photos",
+            "sert à prendre des photographies",
+            "sert à photographier",
+            "elle sert à capturer des images",
+            "elle sert à prendre des photos",
+            "elle sert à prendre des photographies",
+            "elle sert à photographier",
+            "il sert à capturer des images",
+            "il sert à prendre des photos",
+            "il sert à prendre des photographies",
+            "il sert à photographier",
+            "cela sert à capturer des images",
+            "cela sert à prendre des photos",
+            "cela sert à prendre des photographies",
+            "cela sert à photographier"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Photographie / premier appareil photo : Capturer des images.",
+          "invention": "photo",
+          "id": "h2-general-inventions-029",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : capturer des images ?",
+          "answer": "Photographie / premier appareil photo",
+          "aliases": [
+            "Photographie / premier appareil photo",
+            "photographie",
+            "photo",
+            "appareil photo",
+            "premier appareil photo",
+            "appareil photographique",
+            "daguerréotype",
+            "la Photographie / premier appareil photo",
+            "la photographie",
+            "la photo",
+            "la appareil photo",
+            "la premier appareil photo",
+            "la appareil photographique",
+            "la daguerréotype",
+            "le Photographie / premier appareil photo",
+            "le photographie",
+            "le photo",
+            "le appareil photo",
+            "le premier appareil photo",
+            "le appareil photographique",
+            "le daguerréotype",
+            "une Photographie / premier appareil photo",
+            "une photographie",
+            "une photo",
+            "une appareil photo",
+            "une premier appareil photo",
+            "une appareil photographique",
+            "une daguerréotype",
+            "un Photographie / premier appareil photo",
+            "un photographie",
+            "un photo",
+            "un appareil photo",
+            "un premier appareil photo",
+            "un appareil photographique",
+            "un daguerréotype"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Capturer des images : Photographie / premier appareil photo.",
+          "invention": "photo",
+          "id": "h2-general-inventions-030",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Télégraphe en morse ?",
+          "answer": "Transmettre des messages grâce à un code",
+          "aliases": [
+            "Transmettre des messages grâce à un code",
+            "transmettre des messages en morse",
+            "envoyer des messages codés",
+            "à transmettre des messages grâce à un code",
+            "à transmettre des messages en morse",
+            "à envoyer des messages codés",
+            "sert à transmettre des messages grâce à un code",
+            "sert à transmettre des messages en morse",
+            "sert à envoyer des messages codés",
+            "elle sert à transmettre des messages grâce à un code",
+            "elle sert à transmettre des messages en morse",
+            "elle sert à envoyer des messages codés",
+            "il sert à transmettre des messages grâce à un code",
+            "il sert à transmettre des messages en morse",
+            "il sert à envoyer des messages codés",
+            "cela sert à transmettre des messages grâce à un code",
+            "cela sert à transmettre des messages en morse",
+            "cela sert à envoyer des messages codés"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Télégraphe en morse : Transmettre des messages grâce à un code.",
+          "invention": "morse",
+          "id": "h2-general-inventions-031",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : transmettre des messages grâce à un code ?",
+          "answer": "Télégraphe en morse",
+          "aliases": [
+            "Télégraphe en morse",
+            "télégraphe morse",
+            "télégraphe de Morse",
+            "télégraphe en code morse",
+            "la Télégraphe en morse",
+            "la télégraphe morse",
+            "la télégraphe de Morse",
+            "la télégraphe en code morse",
+            "le Télégraphe en morse",
+            "le télégraphe morse",
+            "le télégraphe de Morse",
+            "le télégraphe en code morse",
+            "une Télégraphe en morse",
+            "une télégraphe morse",
+            "une télégraphe de Morse",
+            "une télégraphe en code morse",
+            "un Télégraphe en morse",
+            "un télégraphe morse",
+            "un télégraphe de Morse",
+            "un télégraphe en code morse"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Transmettre des messages grâce à un code : Télégraphe en morse.",
+          "invention": "morse",
+          "id": "h2-general-inventions-032",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Dynamo ?",
+          "answer": "Produire de l’électricité à partir d’un mouvement",
+          "aliases": [
+            "Produire de l’électricité à partir d’un mouvement",
+            "Produire de de l’électricité à partir d’un mouvement",
+            "transformer un mouvement en électricité",
+            "produire de l’électricité grâce au mouvement",
+            "à produire de l’électricité à partir d’un mouvement",
+            "à produire de de l’électricité à partir d’un mouvement",
+            "à transformer un mouvement en électricité",
+            "à produire de l’électricité grâce au mouvement",
+            "sert à produire de l’électricité à partir d’un mouvement",
+            "sert à produire de de l’électricité à partir d’un mouvement",
+            "sert à transformer un mouvement en électricité",
+            "sert à produire de l’électricité grâce au mouvement",
+            "elle sert à produire de l’électricité à partir d’un mouvement",
+            "elle sert à produire de de l’électricité à partir d’un mouvement",
+            "elle sert à transformer un mouvement en électricité",
+            "elle sert à produire de l’électricité grâce au mouvement",
+            "il sert à produire de l’électricité à partir d’un mouvement",
+            "il sert à produire de de l’électricité à partir d’un mouvement",
+            "il sert à transformer un mouvement en électricité",
+            "il sert à produire de l’électricité grâce au mouvement",
+            "cela sert à produire de l’électricité à partir d’un mouvement",
+            "cela sert à produire de de l’électricité à partir d’un mouvement",
+            "cela sert à transformer un mouvement en électricité",
+            "cela sert à produire de l’électricité grâce au mouvement"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Dynamo : Produire de l’électricité à partir d’un mouvement.",
+          "invention": "dynamo",
+          "id": "h2-general-inventions-033",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : produire de l’électricité à partir d’un mouvement ?",
+          "answer": "Dynamo",
+          "aliases": [
+            "Dynamo",
+            "dynamo électrique",
+            "machine dynamoélectrique",
+            "la Dynamo",
+            "la dynamo électrique",
+            "la machine dynamoélectrique",
+            "le Dynamo",
+            "le dynamo électrique",
+            "le machine dynamoélectrique",
+            "une Dynamo",
+            "une dynamo électrique",
+            "une machine dynamoélectrique",
+            "un Dynamo",
+            "un dynamo électrique",
+            "un machine dynamoélectrique"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Produire de l’électricité à partir d’un mouvement : Dynamo.",
+          "invention": "dynamo",
+          "id": "h2-general-inventions-034",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Téléphone ?",
+          "answer": "Parler à distance",
+          "aliases": [
+            "Parler à distance",
+            "téléphoner",
+            "communiquer oralement à distance",
+            "à parler à distance",
+            "à téléphoner",
+            "à communiquer oralement à distance",
+            "sert à parler à distance",
+            "sert à téléphoner",
+            "sert à communiquer oralement à distance",
+            "elle sert à parler à distance",
+            "elle sert à téléphoner",
+            "elle sert à communiquer oralement à distance",
+            "il sert à parler à distance",
+            "il sert à téléphoner",
+            "il sert à communiquer oralement à distance",
+            "cela sert à parler à distance",
+            "cela sert à téléphoner",
+            "cela sert à communiquer oralement à distance"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Téléphone : Parler à distance.",
+          "invention": "telephone",
+          "id": "h2-general-inventions-035",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : parler à distance ?",
+          "answer": "Téléphone",
+          "aliases": [
+            "Téléphone",
+            "téléphone de Bell",
+            "la Téléphone",
+            "la téléphone de Bell",
+            "le Téléphone",
+            "le téléphone de Bell",
+            "une Téléphone",
+            "une téléphone de Bell",
+            "un Téléphone",
+            "un téléphone de Bell"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Parler à distance : Téléphone.",
+          "invention": "telephone",
+          "id": "h2-general-inventions-036",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Phonographe ?",
+          "answer": "Enregistrer et reproduire des sons",
+          "aliases": [
+            "Enregistrer et reproduire des sons",
+            "enregistrer des sons et les reproduire",
+            "enregistrer et écouter des sons",
+            "à enregistrer et reproduire des sons",
+            "à enregistrer des sons et les reproduire",
+            "à enregistrer et écouter des sons",
+            "sert à enregistrer et reproduire des sons",
+            "sert à enregistrer des sons et les reproduire",
+            "sert à enregistrer et écouter des sons",
+            "elle sert à enregistrer et reproduire des sons",
+            "elle sert à enregistrer des sons et les reproduire",
+            "elle sert à enregistrer et écouter des sons",
+            "il sert à enregistrer et reproduire des sons",
+            "il sert à enregistrer des sons et les reproduire",
+            "il sert à enregistrer et écouter des sons",
+            "cela sert à enregistrer et reproduire des sons",
+            "cela sert à enregistrer des sons et les reproduire",
+            "cela sert à enregistrer et écouter des sons"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Phonographe : Enregistrer et reproduire des sons.",
+          "invention": "phonographe",
+          "id": "h2-general-inventions-037",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : enregistrer et reproduire des sons ?",
+          "answer": "Phonographe",
+          "aliases": [
+            "Phonographe",
+            "phonographe d’Edison",
+            "la Phonographe",
+            "la phonographe d’Edison",
+            "le Phonographe",
+            "le phonographe d’Edison",
+            "une Phonographe",
+            "une phonographe d’Edison",
+            "un Phonographe",
+            "un phonographe d’Edison"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Enregistrer et reproduire des sons : Phonographe.",
+          "invention": "phonographe",
+          "id": "h2-general-inventions-038",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Vaccin contre la rage (Pasteur) ?",
+          "answer": "Protéger contre la rage",
+          "aliases": [
+            "Protéger contre la rage",
+            "vacciner contre la rage",
+            "prévenir la rage",
+            "à protéger contre la rage",
+            "à vacciner contre la rage",
+            "à prévenir la rage",
+            "sert à protéger contre la rage",
+            "sert à vacciner contre la rage",
+            "sert à prévenir la rage",
+            "elle sert à protéger contre la rage",
+            "elle sert à vacciner contre la rage",
+            "elle sert à prévenir la rage",
+            "il sert à protéger contre la rage",
+            "il sert à vacciner contre la rage",
+            "il sert à prévenir la rage",
+            "cela sert à protéger contre la rage",
+            "cela sert à vacciner contre la rage",
+            "cela sert à prévenir la rage"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Vaccin contre la rage (Pasteur) : Protéger contre la rage.",
+          "invention": "vaccin",
+          "id": "h2-general-inventions-039",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : protéger contre la rage ?",
+          "answer": "Vaccin contre la rage (Pasteur)",
+          "aliases": [
+            "Vaccin contre la rage (Pasteur)",
+            "vaccin contre la rage",
+            "vaccin de Pasteur contre la rage",
+            "vaccin antirabique",
+            "vaccin de Pasteur",
+            "la Vaccin contre la rage (Pasteur)",
+            "la vaccin contre la rage",
+            "la vaccin de Pasteur contre la rage",
+            "la vaccin antirabique",
+            "la vaccin de Pasteur",
+            "le Vaccin contre la rage (Pasteur)",
+            "le vaccin contre la rage",
+            "le vaccin de Pasteur contre la rage",
+            "le vaccin antirabique",
+            "le vaccin de Pasteur",
+            "une Vaccin contre la rage (Pasteur)",
+            "une vaccin contre la rage",
+            "une vaccin de Pasteur contre la rage",
+            "une vaccin antirabique",
+            "une vaccin de Pasteur",
+            "un Vaccin contre la rage (Pasteur)",
+            "un vaccin contre la rage",
+            "un vaccin de Pasteur contre la rage",
+            "un vaccin antirabique",
+            "un vaccin de Pasteur"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Protéger contre la rage : Vaccin contre la rage (Pasteur).",
+          "invention": "vaccin",
+          "id": "h2-general-inventions-040",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Cinématographe / cinéma ?",
+          "answer": "Filmer et projeter des images animées",
+          "aliases": [
+            "Filmer et projeter des images animées",
+            "filmer et projeter des films",
+            "filmer et projeter des images en mouvement",
+            "à filmer et projeter des images animées",
+            "à filmer et projeter des films",
+            "à filmer et projeter des images en mouvement",
+            "sert à filmer et projeter des images animées",
+            "sert à filmer et projeter des films",
+            "sert à filmer et projeter des images en mouvement",
+            "elle sert à filmer et projeter des images animées",
+            "elle sert à filmer et projeter des films",
+            "elle sert à filmer et projeter des images en mouvement",
+            "il sert à filmer et projeter des images animées",
+            "il sert à filmer et projeter des films",
+            "il sert à filmer et projeter des images en mouvement",
+            "cela sert à filmer et projeter des images animées",
+            "cela sert à filmer et projeter des films",
+            "cela sert à filmer et projeter des images en mouvement"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Cinématographe / cinéma : Filmer et projeter des images animées.",
+          "invention": "cinema",
+          "id": "h2-general-inventions-041",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : filmer et projeter des images animées ?",
+          "answer": "Cinématographe / cinéma",
+          "aliases": [
+            "Cinématographe / cinéma",
+            "cinématographe",
+            "cinéma",
+            "cinématographe Lumière",
+            "cinématographe des frères Lumière",
+            "la Cinématographe / cinéma",
+            "la cinématographe",
+            "la cinéma",
+            "la cinématographe Lumière",
+            "la cinématographe des frères Lumière",
+            "le Cinématographe / cinéma",
+            "le cinématographe",
+            "le cinéma",
+            "le cinématographe Lumière",
+            "le cinématographe des frères Lumière",
+            "une Cinématographe / cinéma",
+            "une cinématographe",
+            "une cinéma",
+            "une cinématographe Lumière",
+            "une cinématographe des frères Lumière",
+            "un Cinématographe / cinéma",
+            "un cinématographe",
+            "un cinéma",
+            "un cinématographe Lumière",
+            "un cinématographe des frères Lumière"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Filmer et projeter des images animées : Cinématographe / cinéma.",
+          "invention": "cinema",
+          "id": "h2-general-inventions-042",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "À quoi sert : Première télévision ?",
+          "answer": "Transmettre des images animées à distance",
+          "aliases": [
+            "Transmettre des images animées à distance",
+            "transmettre des images et des sons à distance",
+            "à transmettre des images animées à distance",
+            "à transmettre des images et des sons à distance",
+            "sert à transmettre des images animées à distance",
+            "sert à transmettre des images et des sons à distance",
+            "elle sert à transmettre des images animées à distance",
+            "elle sert à transmettre des images et des sons à distance",
+            "il sert à transmettre des images animées à distance",
+            "il sert à transmettre des images et des sons à distance",
+            "cela sert à transmettre des images animées à distance",
+            "cela sert à transmettre des images et des sons à distance"
+          ],
+          "hint": "Réponds par une action : calculer, fournir, transmettre, capturer, produire, parler, enregistrer, protéger ou filmer.",
+          "explanation": "Première télévision : Transmettre des images animées à distance.",
+          "invention": "television",
+          "id": "h2-general-inventions-043",
+          "skill": "inventions"
+        },
+        {
+          "type": "text",
+          "prompt": "Quelle invention sert à : transmettre des images animées à distance ?",
+          "answer": "Première télévision",
+          "aliases": [
+            "Première télévision",
+            "télévision",
+            "télé",
+            "premier téléviseur",
+            "téléviseur",
+            "la Première télévision",
+            "la télévision",
+            "la télé",
+            "la premier téléviseur",
+            "la téléviseur",
+            "le Première télévision",
+            "le télévision",
+            "le télé",
+            "le premier téléviseur",
+            "le téléviseur",
+            "une Première télévision",
+            "une télévision",
+            "une télé",
+            "une premier téléviseur",
+            "une téléviseur",
+            "un Première télévision",
+            "un télévision",
+            "un télé",
+            "un premier téléviseur",
+            "un téléviseur"
+          ],
+          "hint": "Cherche le nom de l’objet ou de l’invention étudiée.",
+          "explanation": "Transmettre des images animées à distance : Première télévision.",
+          "invention": "television",
+          "id": "h2-general-inventions-044",
+          "skill": "inventions"
+        },
+        {
+          "invention": "pascaline",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Pascaline (1642) ?",
+          "answer": "XVIIᵉ siècle",
+          "aliases": [
+            "17",
+            "XVII",
+            "17e",
+            "17e siècle",
+            "17ᵉ",
+            "17ᵉ siècle",
+            "17ème",
+            "17ème siècle",
+            "17eme",
+            "17eme siècle",
+            "17ième",
+            "17ième siècle",
+            "17ieme",
+            "17ieme siècle",
+            "17º",
+            "17º siècle",
+            "17°",
+            "17° siècle",
+            "17",
+            "17 siècle",
+            "XVIIe",
+            "XVIIe siècle",
+            "XVIIᵉ",
+            "XVIIᵉ siècle",
+            "XVIIème",
+            "XVIIème siècle",
+            "XVIIeme",
+            "XVIIeme siècle",
+            "XVIIième",
+            "XVIIième siècle",
+            "XVIIieme",
+            "XVIIieme siècle",
+            "XVIIº",
+            "XVIIº siècle",
+            "XVII°",
+            "XVII° siècle",
+            "XVII",
+            "XVII siècle"
+          ],
+          "explanation": "1642 se situe au XVIIᵉ siècle, de 1601 à 1700.",
+          "id": "h2-general-inventions-045",
+          "skill": "inventions"
+        },
+        {
+          "invention": "pile",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Pile électrique (1799) ?",
+          "answer": "XVIIIᵉ siècle",
+          "aliases": [
+            "18",
+            "XVIII",
+            "18e",
+            "18e siècle",
+            "18ᵉ",
+            "18ᵉ siècle",
+            "18ème",
+            "18ème siècle",
+            "18eme",
+            "18eme siècle",
+            "18ième",
+            "18ième siècle",
+            "18ieme",
+            "18ieme siècle",
+            "18º",
+            "18º siècle",
+            "18°",
+            "18° siècle",
+            "18",
+            "18 siècle",
+            "XVIIIe",
+            "XVIIIe siècle",
+            "XVIIIᵉ",
+            "XVIIIᵉ siècle",
+            "XVIIIème",
+            "XVIIIème siècle",
+            "XVIIIeme",
+            "XVIIIeme siècle",
+            "XVIIIième",
+            "XVIIIième siècle",
+            "XVIIIieme",
+            "XVIIIieme siècle",
+            "XVIIIº",
+            "XVIIIº siècle",
+            "XVIII°",
+            "XVIII° siècle",
+            "XVIII",
+            "XVIII siècle"
+          ],
+          "explanation": "1799 se situe au XVIIIᵉ siècle, de 1701 à 1800.",
+          "id": "h2-general-inventions-046",
+          "skill": "inventions"
+        },
+        {
+          "invention": "telegraphe",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Télégraphe (1832) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1832 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-047",
+          "skill": "inventions"
+        },
+        {
+          "invention": "photo",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Photographie / premier appareil photo (1839) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1839 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-048",
+          "skill": "inventions"
+        },
+        {
+          "invention": "morse",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Télégraphe en morse (1840) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1840 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-049",
+          "skill": "inventions"
+        },
+        {
+          "invention": "dynamo",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Dynamo (1870) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1870 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-050",
+          "skill": "inventions"
+        },
+        {
+          "invention": "telephone",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Téléphone (1876) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1876 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-051",
+          "skill": "inventions"
+        },
+        {
+          "invention": "phonographe",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Phonographe (1877) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1877 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-052",
+          "skill": "inventions"
+        },
+        {
+          "invention": "vaccin",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Vaccin contre la rage (Pasteur) (1885) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1885 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-053",
+          "skill": "inventions"
+        },
+        {
+          "invention": "cinema",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Cinématographe / cinéma (1895) ?",
+          "answer": "XIXᵉ siècle",
+          "aliases": [
+            "19",
+            "XIX",
+            "19e",
+            "19e siècle",
+            "19ᵉ",
+            "19ᵉ siècle",
+            "19ème",
+            "19ème siècle",
+            "19eme",
+            "19eme siècle",
+            "19ième",
+            "19ième siècle",
+            "19ieme",
+            "19ieme siècle",
+            "19º",
+            "19º siècle",
+            "19°",
+            "19° siècle",
+            "19",
+            "19 siècle",
+            "XIXe",
+            "XIXe siècle",
+            "XIXᵉ",
+            "XIXᵉ siècle",
+            "XIXème",
+            "XIXème siècle",
+            "XIXeme",
+            "XIXeme siècle",
+            "XIXième",
+            "XIXième siècle",
+            "XIXieme",
+            "XIXieme siècle",
+            "XIXº",
+            "XIXº siècle",
+            "XIX°",
+            "XIX° siècle",
+            "XIX",
+            "XIX siècle"
+          ],
+          "explanation": "1895 se situe au XIXᵉ siècle, de 1801 à 1900.",
+          "id": "h2-general-inventions-054",
+          "skill": "inventions"
+        },
+        {
+          "invention": "television",
+          "hint": "Repense au repère et à l’usage appris dans le cahier.",
+          "context": "Selon les repères de la fiche scolaire.",
+          "type": "text",
+          "prompt": "À quel siècle appartient le repère Première télévision (1931) ?",
+          "answer": "XXᵉ siècle",
+          "aliases": [
+            "20",
+            "XX",
+            "20e",
+            "20e siècle",
+            "20ᵉ",
+            "20ᵉ siècle",
+            "20ème",
+            "20ème siècle",
+            "20eme",
+            "20eme siècle",
+            "20ième",
+            "20ième siècle",
+            "20ieme",
+            "20ieme siècle",
+            "20º",
+            "20º siècle",
+            "20°",
+            "20° siècle",
+            "20",
+            "20 siècle",
+            "XXe",
+            "XXe siècle",
+            "XXᵉ",
+            "XXᵉ siècle",
+            "XXème",
+            "XXème siècle",
+            "XXeme",
+            "XXeme siècle",
+            "XXième",
+            "XXième siècle",
+            "XXieme",
+            "XXieme siècle",
+            "XXº",
+            "XXº siècle",
+            "XX°",
+            "XX° siècle",
+            "XX",
+            "XX siècle"
+          ],
+          "explanation": "1931 se situe au XXᵉ siècle, de 1901 à 2000.",
+          "id": "h2-general-inventions-055",
+          "skill": "inventions"
         }
-      ]
+      ],
+      "sessionSize": 20,
+      "blueprint": {
+        "vapeur": 5,
+        "transports": 5,
+        "industrie": 5,
+        "inventions": 5
+      },
+      "poolNote": "20 questions : exactement cinq par partie. Les banques existantes des parties 1 à 3 sont réutilisées ; les inventions de la partie 4 complètent le bilan."
     }
   ],
   "recap": [
@@ -1968,6 +4748,6 @@
     "La machine à vapeur permet de nouvelles machines qui fabriquent plus vite et en plus grande quantité.",
     "Ces machines sont regroupées dans de grands bâtiments : les premières usines. Elles ont besoin d’énormément de charbon et la production augmente très vite.",
     "Vers les années 1880, l’électricité et le pétrole se développent dans l’industrie aux côtés du charbon. Le charbon reste très utilisé : il n’est pas remplacé partout ni immédiatement.",
-    "Le XIXᵉ siècle connaît de nombreuses inventions révolutionnaires. La fiche montre 1832, 1839, 1876, 1885 et 1895, mais leurs noms ne sont pas visibles : aucune correspondance n’est inventée ici."
+    "Le XIXᵉ siècle connaît de nombreuses inventions révolutionnaires. La fiche montre 1832, 1839, 1876, 1885 et 1895, mais leurs noms ne sont pas visibles : aucune correspondance n’est inventée ici. La partie 4 donne maintenant les correspondances fournies dans le cahier."
   ]
 }
