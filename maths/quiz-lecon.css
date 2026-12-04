@@ -1,0 +1,34 @@
+.lesson-figure svg {
+  display: block;
+  width: min(100%, 340px);
+  height: auto;
+  margin: 0 auto 1rem;
+  color: var(--ink);
+  overflow: visible;
+}
+.lesson-figure text {
+  font-family: system-ui, sans-serif;
+  font-weight: 650;
+}
+.lesson-figure svg .highlight {
+  stroke: var(--accent);
+}
+.lesson-figure svg .organ {
+  fill: #e2eae0;
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.lesson-figure svg .organ.highlight {
+  fill: #f7c69c;
+  stroke: var(--accent);
+  stroke-width: 4;
+}
+#controls form {
+  max-width: 28rem;
+}
+#controls .row, #game > .row, #result .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-top: 1rem;
+}

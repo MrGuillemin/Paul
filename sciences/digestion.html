@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>La digestion — Révision Quest</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../maths/quiz-lecon.css">
+</head>
+<body>
+<a class="skip-link" href="#revision-main">Aller au contenu</a>
+<header class="site-header"><a class="brand" href="../index.html" aria-label="Révision Quest, accueil"><span class="brand-mark" aria-hidden="true">rq.</span><span>Révision Quest<small>LE CARNET DE PAUL</small></span></a><nav class="subject-nav" aria-label="Matières"><a href="../francais/index.html">Français</a><a href="../anglais/index.html">Anglais</a><a href="../maths/index.html">Mathématiques</a><a href="../histoire-geo/index.html">Histoire et géographie</a><a href="index.html" aria-current="true">Sciences</a></nav></header>
+<main id="revision-main" tabindex="-1">
+  <nav class="breadcrumb" aria-label="Fil d’Ariane">
+    <a href="../index.html">Accueil</a> <span aria-hidden="true">›</span>
+    <a href="index.html">Sciences</a> <span aria-hidden="true">›</span>
+    <a href="index.html#corps-humain">Le corps humain</a> <span aria-hidden="true">›</span>
+    <span aria-current="page">La digestion</span>
+  </nav>
+  <section class="top">
+    <p class="eyebrow">Sciences · Le corps humain</p>
+    <h1>La digestion</h1>
+    <p>Suis le parcours des aliments et découvre ce que deviennent les nutriments.</p>
+  </section>
+  <section id="menu" class="card">
+    <h2>Les exercices</h2>
+    <p>Chaque série contient 10 questions. Tu obtiens une correction après chaque réponse.</p>
+    <div class="grid">
+      <button class="tile" type="button"><b>Connaître le vocabulaire</b></button>
+      <button class="tile" type="button"><b>Identifier les organes</b></button>
+      <button class="tile" type="button"><b>Le parcours des aliments</b></button>
+      <button class="tile" type="button"><b>Comprendre la digestion</b></button>
+      <button class="tile" type="button"><b>Défi digestion</b></button>
+    </div>
+    <details class="tip">
+      <summary>À retenir</summary>
+      <p>Dans l’<strong>appareil digestif</strong>, les aliments sont transformés en éléments plus simples appelés <strong>nutriments</strong>. Les nutriments passent dans le sang, qui les transporte vers les parties du corps qui les utilisent.</p>
+    <p><strong>Le parcours des aliments</strong></p>
+    <ol><li>La bouche</li><li>L’œsophage</li><li>L’estomac</li><li>L’intestin grêle</li><li>Le gros intestin</li><li>L’anus</li></ol>
+    <p>Le foie et le pancréas font partie de l’appareil digestif. Les aliments suivent le tube digestif et ne traversent ni le foie ni le pancréas.</p>
+    </details>
+  </section>
+  <section id="game" class="card" hidden>
+    <div class="stats"><span id="exercise"></span><span id="count"></span><span id="quiz-score"></span></div>
+    <div id="progress" class="progress" role="progressbar" aria-label="Questions terminées" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><div id="bar" class="bar"></div></div>
+    <h2 id="question" class="question" tabindex="-1"></h2>
+    <div id="figure" class="lesson-figure"></div>
+    <div id="controls"></div>
+    <p id="feedback" class="feedback" role="status" aria-atomic="true"></p>
+    <div class="row">
+      <button id="next" type="button" class="primary" hidden>Suivant →</button>
+      <button type="button" class="secondary" data-menu>← Les exercices</button>
+    </div>
+  </section>
+  <section id="result" class="card" tabindex="-1" hidden>
+    <h2>Mon bilan</h2>
+    <div id="bigscore" class="bigscore"></div>
+    <div id="stars" class="stars" aria-hidden="true"></div>
+    <p id="resultText"></p>
+    <div class="row">
+      <button type="button" id="replay" class="primary">Nouvelle série</button>
+      <button type="button" data-menu class="secondary">Les exercices</button>
+    </div>
+  </section>
+  <footer><a href="index.html">← Retour à Sciences</a></footer>
+</main>
+<div class="site-note">Un peu de pratique, chaque jour. À ton rythme.</div>
+<script src="../app.js"></script>
+<script type="module" src="digestion.js"></script>
+</body>
+</html>
